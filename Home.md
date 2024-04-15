@@ -26,4 +26,7 @@
 ### * Arquitectura 
 ![imagen](https://github.com/Erikolierq/MISW4204_BackEndRest_24/assets/9093509/0720d49e-81c1-428f-a94b-33632d3e1e32)
 
+### * Documentación de postman
+https://uniandes-my.sharepoint.com/:u:/g/personal/ja_alarcon2_uniandes_edu_co/ESg2Ypp_RbhMjJJce9ZrpEwBnfGCZWSGKPSOdTR3f1i8LQ?e=uHyipL 
+
 
