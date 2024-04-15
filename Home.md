@@ -37,10 +37,10 @@ API REST - Flask. Esta es una API básica que proporciona varios endpoints, para
 # VM de despliegue 
 
 * Se debera contar con una maquina que tenga las siguientes especificaciones 
-> * * OS : Ubuntu 20.04
-> * * Vcpu : 3
-> * * Ram  : 8 gb
-> * * HDD : 25gb
+> *  ```OS : Ubuntu 20.04```
+> *  ```Vcpu : 3```
+> *  ```Ram  : 8 gb```
+> *  ```HDD : 25gb```
 
 * El ambiente deberá contar con las siguientes parametros instalados 
 > *  ```Python 3.8.2 o superior```
@@ -66,10 +66,12 @@ Para ejecutar la aplicación siga las siguientes instrucciones:
 
 ## Consumir los servicios
 * Utilice Postman (o una herramienta equivalente) para realizar solicitudes post a los endpoints disponibles. 
-* Ruta Endpoint 1 [POST]: ```http://ip_servidor:5000/api/auth/singup```
-* Ruta Endpoint 2 [POST]: ```http://ip_servidor:5000/api/auth/login```
-* Ruta Endpoint 1 [POST]: ```http://ip_servidor:5000/api/tasks```
-* Ruta Endpoint 2 [GET]: ```http://ip_servidor:5000/api/tasks```
-* Ruta Endpoint 1 [POST]: ```http://ip_servidor:5000/api/task/id```
-* Ruta Endpoint 2 [DEL]: ```http://ip_servidor:5000/api/task/id````
+> * Ruta Endpoint 1 [POST]: ```http://ip_servidor:5000/api/auth/singup```
+> * Ruta Endpoint 2 [POST]: ```http://ip_servidor:5000/api/auth/login```
+> * Ruta Endpoint 1 [POST]: ```http://ip_servidor:5000/api/tasks```
+> * Ruta Endpoint 2 [GET]: ```http://ip_servidor:5000/api/tasks```
+> * Ruta Endpoint 1 [POST]: ```http://ip_servidor:5000/api/task/id```
+> * Ruta Endpoint 2 [DEL]: ```http://ip_servidor:5000/api/task/id````
+
+***
 
