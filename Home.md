@@ -57,6 +57,7 @@ Para ejecutar la aplicación siga las siguientes instrucciones:
 ## Instalar dependecias de proyecto
 > * ```$ git checkout develop ```
 > * ```$ python3 -m venv nuevo_ambiente```
+> * ```$ source nuevo_ambiente/bin/activate```
 > * ```$ cd flaskr```
 > * ```$ pip install -r requirements.txt```
 > * ```$ mkdir videos```
