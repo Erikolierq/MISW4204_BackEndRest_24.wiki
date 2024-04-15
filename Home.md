@@ -55,7 +55,6 @@ API REST - Flask. Esta es una API básica que proporciona varios endpoints, para
 Para ejecutar la aplicación siga las siguientes instrucciones: 
 
 ## Instalar dependecias de proyecto
-> * ```$ git checkout develop ```
 > * ```$ python3 -m venv nuevo_ambiente```
 > * ```$ source nuevo_ambiente/bin/activate```
 > * ```$ cd flaskr```
