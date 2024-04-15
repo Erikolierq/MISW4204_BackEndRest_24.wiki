@@ -15,7 +15,7 @@
 
 - [Documento](https://uniandes-my.sharepoint.com/:b:/g/personal/d_caycedod_uniandes_edu_co/EYb_LVgmnVJFsTef0ccTDKoB1NzskpH_aGI--uxgUI4AcA?e=qKbBfz)
 
-- [Presentación PPT](https://uniandes-my.sharepoint.com/:p:/g/personal/ja_alarcon2_uniandes_edu_co/Eddx3B3E28pNluFBx-i6jJ0Bt9-_h8Q9ngCUE9HRmsh3oA?e=sxENo9)
+- [Presentación PPT](https://uniandes-my.sharepoint.com/:b:/g/personal/ja_alarcon2_uniandes_edu_co/EXaQWai0G8FIoAnUK1qBxGcBClnBpJNbIpPitok8UEEHiw?e=2YGCni)
 
 - [Sustentación en vídeo](https://ugc.padletcdn.com/uploads/padlet-uploads/2415529495/6a354640c50a038e4633505f06148609/Epic_Games.mp4?expiry_token=5WaHZRdGG3LkUVQGy3SZ-zdRtq89aJeottSBaF_Hii8EGDVBG-vnLc5ZfL_2GiKosWMOCkHArMcc8LorETHcZ5FFphkTzj0jxbAW1zdG7n1hK3owclc9PVipduZJ7r7Q0fZ1hpIjCQ_ufVpeQC__wcdz4HYxH2ErMixh2yBbMHnS0cGMldNAg12J1n2lMZLl2FBXkDqElC6oLuUf64_z_g==)
 
