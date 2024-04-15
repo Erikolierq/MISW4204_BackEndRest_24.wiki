@@ -23,3 +23,7 @@
 
 - [Documento](https://uniandes-my.sharepoint.com/:b:/g/personal/ja_alarcon2_uniandes_edu_co/ET2P9qh8atVHvGDlvKdLHDoBjgbssizDGXjh_vpDlUBTfg?e=STPyfj)
 
+### * Arquitectura 
+![imagen](https://github.com/Erikolierq/MISW4204_BackEndRest_24/assets/9093509/0720d49e-81c1-428f-a94b-33632d3e1e32)
+
+
