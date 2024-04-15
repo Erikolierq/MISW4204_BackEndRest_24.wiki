@@ -34,13 +34,26 @@
 # API REST- Flask (VideoApp)
 API REST - Flask. Esta es una API básica que proporciona varios endpoints, para autenticar y registrar usuarios ,ademas de la posibilidad de carga de videos que deseen sus usuarios Esta aplicación está desarrollada para el curso de Desarrollo de Soluciones Cloud. 
 
-# Ejecución 
+# VM de despliegue 
+
+* Se debera contar con una maquina que tenga las siguientes especificaciones 
+> * * OS : Ubuntu 20.04
+> * * Vcpu : 3
+> * * Ram  : 8 gb
+> * * HDD : 25gb
+
+* El ambiente deberá contar con las siguientes parametros instalados 
+> *  Python 3.8.2 o superior
+> *  Pip
+> *  Git
+
+* Descargar el proyecto de Git 
+> * ```$ git clone https://github.com/Erikolierq/MISW4204_BackEndRest_24.git``` 
+
+
 Para ejecutar la aplicación siga las siguientes instrucciones: 
 
-## Actualizar e instalar dependecias de git
-
-* ```$ sudo apt-get update```
-* ```$ sudo apt-get install git```
+## Instalar dependecias de proyecto
 
 * ```$ python3 -m venv nuevo_ambiente```
 * ```$ source nuevo_ambiente/bin/activate```
