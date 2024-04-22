@@ -90,6 +90,7 @@ Para ejecutar la aplicación siga las siguientes instrucciones:
 
 ### Reporte de performance
 
-[Arquitectura Video App.pdf](https://github.com/Erikolierq/MISW4204_BackEndRest_24/files/15057172/Arquitectura.Video.App.pdf)
+[E2-Arquitectura de la aplicación.pdf](https://github.com/Erikolierq/MISW4204_BackEndRest_24/files/15057180/E2-Arquitectura.de.la.aplicacion.pdf)
+
 
 
