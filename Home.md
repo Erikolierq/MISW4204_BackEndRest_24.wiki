@@ -84,4 +84,9 @@ Para ejecutar la aplicación siga las siguientes instrucciones:
 
 [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/d_caycedod_uniandes_edu_co/ES4T6DfQxnFOu0wOe4Ntn6wBopvtje5d0TIlzpp_NjXmAw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=4fgdfa)
 
+### Reporte de performance
+
+[E1-Análisis de capacidad.pdf](https://github.com/Erikolierq/MISW4204_BackEndRest_24/files/15056547/E1-Analisis.de.capacidad.pdf)
+
+
 
