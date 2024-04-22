@@ -29,6 +29,9 @@
 ### * Documentación de postman
 [Documentacion en Postman](https://uniandes-my.sharepoint.com/:u:/g/personal/ja_alarcon2_uniandes_edu_co/ESg2Ypp_RbhMjJJce9ZrpEwBnfGCZWSGKPSOdTR3f1i8LQ?e=uHyipL )
 
+### * Sustentación semana 2: Presentada en vivo al tutor el jueves 18 abril 3:30pm 
+
+
 ***
 
 # API REST- Flask (VideoApp)
@@ -74,4 +77,10 @@ Para ejecutar la aplicación siga las siguientes instrucciones:
 > * Ruta Endpoint 6 [DEL]:```http://ip_servidor:5000/api/task/id```
 
 ***
+
+# Semana 3
+
+### * Sustentación semana 3:
+
+
 
