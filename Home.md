@@ -80,7 +80,7 @@ Para ejecutar la aplicación siga las siguientes instrucciones:
 
 # Semana 3
 
-### * Sustentación semana 3:
+### Sustentación semana 3:
 
 [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/d_caycedod_uniandes_edu_co/ES4T6DfQxnFOu0wOe4Ntn6wBopvtje5d0TIlzpp_NjXmAw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=4fgdfa)
 
