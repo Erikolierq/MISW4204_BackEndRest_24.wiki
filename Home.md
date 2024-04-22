@@ -88,7 +88,7 @@ Para ejecutar la aplicación siga las siguientes instrucciones:
 
 [E1-Análisis de capacidad.pdf](https://github.com/Erikolierq/MISW4204_BackEndRest_24/files/15056547/E1-Analisis.de.capacidad.pdf)
 
-### Reporte de performance
+### Arquitectura APP
 
 [E2-Arquitectura de la aplicación.pdf](https://github.com/Erikolierq/MISW4204_BackEndRest_24/files/15057180/E2-Arquitectura.de.la.aplicacion.pdf)
 
