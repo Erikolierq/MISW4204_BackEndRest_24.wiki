@@ -88,5 +88,8 @@ Para ejecutar la aplicación siga las siguientes instrucciones:
 
 [E1-Análisis de capacidad.pdf](https://github.com/Erikolierq/MISW4204_BackEndRest_24/files/15056547/E1-Analisis.de.capacidad.pdf)
 
+### Reporte de performance
+
+[Arquitectura Video App.pdf](https://github.com/Erikolierq/MISW4204_BackEndRest_24/files/15057172/Arquitectura.Video.App.pdf)
 
 
