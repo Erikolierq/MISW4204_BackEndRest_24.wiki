@@ -99,6 +99,7 @@ Para ejecutar la aplicación siga las siguientes instrucciones:
 
 
 ### Reporte de performance con escalabilidad y comparación: 
+[E2-Análisis de capacidad.pdf](https://github.com/Erikolierq/MISW4204_BackEndRest_24/files/15215360/E2-Analisis.de.capacidad.pdf)
 
 
 ### Arquitectura APP:
