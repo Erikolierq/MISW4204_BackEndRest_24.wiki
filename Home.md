@@ -103,7 +103,7 @@ Para ejecutar la aplicación siga las siguientes instrucciones:
 
 [E2-Análisis de capacidad.pdf](https://github.com/Erikolierq/MISW4204_BackEndRest_24/files/15215596/E2-Analisis.de.capacidad.pdf)
 
-[VideoApp-performance-report-7.pdf](https://github.com/Erikolierq/MISW4204_BackEndRest_24/files/15215667/VideoApp-performance-report-7.pdf)
+
 
 ### Arquitectura APP:
 [E3-Arquitectura de la aplicación.pdf](https://github.com/Erikolierq/MISW4204_BackEndRest_24/files/15215666/E3-Arquitectura.de.la.aplicacion.pdf)
