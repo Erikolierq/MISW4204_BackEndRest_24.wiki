@@ -95,12 +95,21 @@ Para ejecutar la aplicación siga las siguientes instrucciones:
 ***
 # Semana 5
 
-### Sustentación semana 5: [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/ja_alarcon2_uniandes_edu_co/EbgHdjcCnw1Nq7WjHM5ee0MB1iqVtPIwPCwY77gTAPGfMQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Y0R1cm)
+### Sustentación semana 5: 
+
+[Video](https://uniandes-my.sharepoint.com/:v:/g/personal/ja_alarcon2_uniandes_edu_co/EbgHdjcCnw1Nq7WjHM5ee0MB1iqVtPIwPCwY77gTAPGfMQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Y0R1cm)
 
 ### Reporte de performance con escalabilidad y comparación: 
 
 [E2-Análisis de capacidad.pdf](https://github.com/Erikolierq/MISW4204_BackEndRest_24/files/15215596/E2-Analisis.de.capacidad.pdf)
 
+[VideoApp-performance-report-7.pdf](https://github.com/Erikolierq/MISW4204_BackEndRest_24/files/15215667/VideoApp-performance-report-7.pdf)
 
 ### Arquitectura APP:
+[E3-Arquitectura de la aplicación.pdf](https://github.com/Erikolierq/MISW4204_BackEndRest_24/files/15215666/E3-Arquitectura.de.la.aplicacion.pdf)
+
+
+
+
+
 
