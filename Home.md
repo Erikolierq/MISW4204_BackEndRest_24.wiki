@@ -129,6 +129,8 @@ Para ejecutar la aplicación siga las siguientes instrucciones:
 ### Análisis de capacidad
 
 
+### Arquitectura APP:
+
 
 
 
