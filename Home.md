@@ -103,10 +103,16 @@ Para ejecutar la aplicación siga las siguientes instrucciones:
 
 [E2-Análisis de capacidad.pdf](https://github.com/Erikolierq/MISW4204_BackEndRest_24/files/15215596/E2-Analisis.de.capacidad.pdf)
 
-
-
 ### Arquitectura APP:
 [E3-Arquitectura de la aplicación.pdf](https://github.com/Erikolierq/MISW4204_BackEndRest_24/files/15215666/E3-Arquitectura.de.la.aplicacion.pdf)
+
+# Semana 6
+
+### Sustentación semana 6: 
+
+[Video](Link)
+
+
 
 
 
