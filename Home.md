@@ -112,10 +112,11 @@ Para ejecutar la aplicación siga las siguientes instrucciones:
 
 ### Sustentación semana 6: 
 
-[Video](Link)
+[Video](https://uniandes-my.sharepoint.com/:v:/r/personal/e_olierq_uniandes_edu_co/Documents/Grabaciones/MISO-202412-20240512_204126-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?csf=1&web=1&e=CpvxJH)
 
+### Análisis de capacidad
 
-
+[E3-Análisis de capacidad.pdf](https://github.com/Erikolierq/MISW4204_BackEndRest_24/files/15288695/E3-Analisis.de.capacidad.pdf)
 
 
 
