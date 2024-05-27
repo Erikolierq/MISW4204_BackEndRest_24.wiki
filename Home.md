@@ -124,5 +124,20 @@ Para ejecutar la aplicación siga las siguientes instrucciones:
 [E4-Arquitectura de la aplicación.pdf](https://github.com/Erikolierq/MISW4204_BackEndRest_24/files/15288825/E4-Arquitectura.de.la.aplicacion.pdf)
 
 
+# Semana 8
+
+### Sustentación semana 8: 
+
+[Video](https://uniandes-my.sharepoint.com/:v:/g/personal/ja_alarcon2_uniandes_edu_co/EW_Ms92Y5zJImf0pEBZ9U0sBpCG22W--1kazVISzZUriew?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=OID7gk)
+
+### Análisis de capacidad
+
+Analisis de capacidad
+
+
+### Arquitectura APP:
+
+Arquitectura de la aplicación
+
 
 
