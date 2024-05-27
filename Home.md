@@ -132,7 +132,8 @@ Para ejecutar la aplicación siga las siguientes instrucciones:
 
 ### Análisis de capacidad
 
-Analisis de capacidad
+[E5-Analisis de capacidad.pdf](https://github.com/Erikolierq/MISW4204_BackEndRest_24/files/15450014/E5-Analisis.de.capacidad.pdf)
+
 
 
 ### Arquitectura APP:
