@@ -140,5 +140,5 @@ Para ejecutar la aplicación siga las siguientes instrucciones:
 
 Arquitectura de la aplicación
 
-
+[E5-Arquitectura de la aplicación.pdf](https://github.com/Erikolierq/MISW4204_BackEndRest_24/files/15450430/E5-Arquitectura.de.la.aplicacion.pdf)
 
